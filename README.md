@@ -22,7 +22,7 @@ You can switch between two trained models from the sidebar and see live confiden
 ![Home Page](images/Emotion_detection_app.png)
 
 **Prediction**
-![Prediction](imagess/prediction.png)
+![Prediction](images/prediction.png)
 
 ## 📊 Model Performance
 
